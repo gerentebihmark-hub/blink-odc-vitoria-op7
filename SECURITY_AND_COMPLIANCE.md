@@ -1,6 +1,6 @@
 # Segurança, Privacidade e Conformidade LGPD
 
-## Unidade: OdontoCompany Vitória
+## Unidade: OdontoCompany Marechal Campos
 * **Responsável Técnica:** Dra. Georgia Lavagnoli (CRO-ES 4325 | EPAO 2369)
 * **Endereço:** Avenida Marechal Campos, 180, Consolação, Vitória/ES - CEP 29045-460
 * **Data de Implementação:** Novembro de 2026
